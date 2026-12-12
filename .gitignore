@@ -1,0 +1,7 @@
+saved_models*/
+evaluation_results/
+*.h5
+*.keras
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
